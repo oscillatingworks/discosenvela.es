@@ -1,7 +1,16 @@
+- name: "Material Velado / 01.12.26"
+  type: release
+  highlight: true
+  image: img/events/material-velado-017.jpg
+  platforms:
+    - name: Radio Relativa
+      url: https://radiorelativa.eu/episode/material-velado-w-albrsse-1796060343
+    - name: SoundCloud
+      url: https://soundcloud.com/discosenvela/material-velado-017-albrsse
+
 - name: "Velada 005 / 28.11.26 / Tickets"
   url: https://link.dice.fm/k402b9fd2995
   image: img/events/velada005.jpg
-  highlight: true
 
 - name: "Material Velado / 03.11.26"
   type: release
